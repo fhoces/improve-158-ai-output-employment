@@ -1,0 +1,16 @@
+file	public address	sha256	note
+occ_level.csv	https://github.com/openai/GPTs-are-GPTs (data/occ_level.csv)	40c74f53de40aec91c0017d80690cbba915f83a8bb414bcf2f884692f1749acb	Eloundou et al. occupation scores
+2018-occupation-code-list-and-crosswalk.xlsx	https://www.census.gov/topics/employment/industry-occupation/guidance/code-lists.html	fee29336908faaf9ae2f255c721dca6815cb910af0fe1dab699c83f6d8833716	Census 2018 occupation code list and crosswalk
+soc_2010_to_2018_crosswalk.xlsx	https://www.bls.gov/soc/2018/crosswalks.htm	f3a847561562d3e5a30eb848f2902a5f7b02e9c48b3d7f2cc8879899fbc242a7	BLS SOC 2010 to 2018 crosswalk
+usa_00013.csv.gz	https://usa.ipums.org (extract: samples 2000 5%, ACS 5-year 2005-2009, 2010-2014, 2011-2015, 2015-2019; employed persons; variables in README)	6c4ef4da594a41050ff6926792fab30e7a9fd34b5f35eac0232a459120df5d02	IPUMS USA, free registration
+usa_00013.xml	https://usa.ipums.org (extract: samples 2000 5%, ACS 5-year 2005-2009, 2010-2014, 2011-2015, 2015-2019; employed persons; variables in README)	bf6d89b31cac78130fe6433a604cc5465b17e848c050c19cb8ce1def9acc4ef0	IPUMS USA, free registration
+usa_00013.cbk	https://usa.ipums.org (extract: samples 2000 5%, ACS 5-year 2005-2009, 2010-2014, 2011-2015, 2015-2019; employed persons; variables in README)	c6385d17da059c7e0b5c9ea1cff95a2628cefed7e9e6fcfe6d98d7ff6df546f5	IPUMS USA, free registration
+SAGDP.zip	https://apps.bea.gov/regional/zip/SAGDP.zip	3d3c5bc7bd243138cd4ec07d6f5e862bdb533683a538c3a6db61aa2fbc7085ef	BEA state GDP by industry, vintage of 30 September 2026
+2017_annual_singlefile.zip	https://data.bls.gov/cew/data/files/<year>/csv/2017_annual_singlefile.zip	f0f6f86ebd3493d7b6ac1e6f0ef7f7f937d16ed0494d18a47fd78afa0a29e09d	BLS QCEW annual averages
+2018_annual_singlefile.zip	https://data.bls.gov/cew/data/files/<year>/csv/2018_annual_singlefile.zip	7a5f948c28ef7f5498bb3522d36c80eb6ca8fed1942159dc897286f648b6115e	BLS QCEW annual averages
+2019_annual_singlefile.zip	https://data.bls.gov/cew/data/files/<year>/csv/2019_annual_singlefile.zip	ce3b0bbab9098170cd7f646908e6dfa6181db4119edfdb21f80ae415be1eae29	BLS QCEW annual averages
+2020_annual_singlefile.zip	https://data.bls.gov/cew/data/files/<year>/csv/2020_annual_singlefile.zip	dbc9eea24a9dd1d7d5c011defba76e47f6d938b714933c851517e2737d02be44	BLS QCEW annual averages
+2021_annual_singlefile.zip	https://data.bls.gov/cew/data/files/<year>/csv/2021_annual_singlefile.zip	96fc23b5f16adeaed7a97ae4063bb59feda1471c635082c4ccdcd6c42882d209	BLS QCEW annual averages
+2022_annual_singlefile.zip	https://data.bls.gov/cew/data/files/<year>/csv/2022_annual_singlefile.zip	29f852b0f6405615b45e41d40e930d2e93dd8cecab505f8395b0ceb50061551d	BLS QCEW annual averages
+2023_annual_singlefile.zip	https://data.bls.gov/cew/data/files/<year>/csv/2023_annual_singlefile.zip	6284aff110a81196803c4f2ab8613a511838878d1763b8a1a8a21231200b8f61	BLS QCEW annual averages
+2024_annual_singlefile.zip	https://data.bls.gov/cew/data/files/<year>/csv/2024_annual_singlefile.zip	334ac1ec9101f516ed9698859a165666c6f6d08a51b35cb5fc1e1bf62e06b0da	BLS QCEW annual averages
