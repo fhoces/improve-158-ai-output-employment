@@ -5,8 +5,8 @@
 | Study | AI, Output, and Employment |
 | Authors | Andrew Johnston and Christos A. Makridis, 2026 |
 | Version used | CESifo Working Paper 12579 (55 pages with the online appendix) |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 5 of 7: the chain runs from public raw data and misses the paper's result; marks "our code", "sample not pinned", "output mapping not pinned", "later BEA vintage", "past a failed gate" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 4 of 6: the chain runs from public raw data and misses the paper's result; marks "our code", "sample not pinned", "output mapping not pinned", "later BEA vintage", "past a failed gate" |
 | Date | 11 December 2026 |
 | Done by | Claude Opus 5.5 (implementer) and Claude Opus 5.5 (coordination, adviser and data downloads), under the census project's improvement protocol |
 | Cost | About 10 dollars at list prices (implementer 5.48; coordination, downloads and filing about 4) |
@@ -17,7 +17,7 @@ The paper finds that state by industry cells more exposed to AI saw real output 
 relative to less exposed cells, but the authors published no code and no data. This repository rebuilds the whole
 chain in R from public raw data: the exposure index from occupation scores and census occupation shares, the
 employment and output panels, and the event studies of Table 2 and Figure 1. The chain runs and misses: our 2021
-output coefficient is -0.027 against the paper's +0.065, so the result is not reproduced; the score of 5 records a
+output coefficient is -0.027 against the paper's +0.065, so the result is not reproduced; the score of 4 records a
 chain that runs, with its gaps named.
 
 ## 2. What the authors published
